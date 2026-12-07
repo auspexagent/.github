@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/auspexagent/.github/main/profile/assets/banner.png" alt="Auspex: read the signs first" width="100%">
+  <img src="https://raw.githubusercontent.com/auspexagent/.github/main/profile/assets/banner.png?v=2" alt="Auspex: public signs on Robinhood, every sign linked to its source" width="100%">
 </p>
 
 <h3 align="center">
-  <img src="https://raw.githubusercontent.com/auspexagent/.github/main/profile/assets/mark.png" alt="" width="22" height="22">&nbsp;Public signs on Robinhood Chain, each with the link that proves it
+  <img src="https://raw.githubusercontent.com/auspexagent/.github/main/profile/assets/mark.png?v=2" alt="" width="22" height="22">&nbsp;Public signs on Robinhood Chain, each with the link that proves it
 </h3>
 
 <p align="center">
