@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/auspexagent/.github/main/profile/assets/banner.png?v=2" alt="Auspex: public signs on Robinhood, every sign linked to its source" width="100%">
+  <img src="https://raw.githubusercontent.com/auspexagent/.github/main/profile/assets/banner.png?v=3" alt="Auspex: read in public, ask in private. Signs on Robinhood Chain, each linked to its source." width="100%">
 </p>
 
 <h3 align="center">
